@@ -90,8 +90,15 @@ src/
         ├── paso5.js                 # Primitivos vs no primitivos: valor vs referencia
         ├── paso6.js                 # Funciones vs métodos objeto, this
         ├── paso7.js                 # Constructor Object()
+        ├── paso21.js                # JSON: notación de puntos y corchetes
+        ├── paso22.js                # JSON.parse() y JSON.stringify()
+        ├── paso23.js                # Operador de encadenamiento opcional (?.)
+        ├── paso24.js                # Desestructuración de objetos
+        ├── laboratorios/
+        │   └── laboratorio1.js      # Validador de manifiestos de carga
         └── talleres/
-            └── tallere1.js          # Manipulación de objetos de animales
+            ├── taller1.js           # Manipulación de objetos de animales
+            └── taller2.js           # Recetas: cálculo de ingredientes y dificultad
 ```
 
 Cada tema es un subdirectorio dentro de `src/lecciones/`. Los talleres prácticos están dentro del subdirectorio `talleres/` de cada tema.
@@ -184,7 +191,13 @@ Cada tema es un subdirectorio dentro de `src/lecciones/`. Los talleres práctico
 | `src/lecciones/objetos/paso5.js` | Tipos primitivos vs no primitivos: valor vs referencia |
 | `src/lecciones/objetos/paso6.js` | Funciones vs métodos de objeto, palabra clave `this` |
 | `src/lecciones/objetos/paso7.js` | Constructor `Object()` y cuándo usarlo |
-| `src/lecciones/objetos/talleres/tallere1.js` | Manipulación de objetos de animales (acceder, agregar, eliminar propiedades) |
+| `src/lecciones/objetos/paso21.js` | JSON: qué es y acceso con notación de puntos y corchetes |
+| `src/lecciones/objetos/paso22.js` | `JSON.parse()` y `JSON.stringify()` con `replacer` y `spacer` |
+| `src/lecciones/objetos/paso23.js` | Operador de encadenamiento opcional (`?.`) |
+| `src/lecciones/objetos/paso24.js` | Desestructuración de objetos: renombrado, defaults, anidados y notación abreviada |
+| `src/lecciones/objetos/laboratorios/laboratorio1.js` | Validador de manifiestos de carga: normaliza unidades y valida (`normalizeUnits`, `validateManifest`, `processManifest`) |
+| `src/lecciones/objetos/talleres/taller1.js` | Manipulación de objetos de animales (acceder, agregar, eliminar propiedades) |
+| `src/lecciones/objetos/talleres/taller2.js` | Recetas: cálculo de ingredientes totales y nivel de dificultad |
 
 ## Stack
 
