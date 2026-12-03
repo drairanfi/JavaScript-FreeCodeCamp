@@ -9,7 +9,7 @@ new Object()
 // El constructor Object() puede utilizarse con o sin la palabra clave new. Cuando se llama como función sin new, se comporta de manera diferente dependiendo del tipo de valor que se le pase. Aquí tienes un ejemplo de cómo usar el constructor Object() sin la palabra clave new:
 
 const numPaso7 = 42;
-const numObjPaso7 = Object(num); // Crea un objeto envoltorio para el número
+const numObjPaso7 = Object(numPaso7); // Crea un objeto envoltorio para el número
 
 console.log(numObjPaso7);
 console.log(typeof numObjPaso7); // "object"
