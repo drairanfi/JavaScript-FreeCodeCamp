@@ -96,6 +96,8 @@ src/
         ├── paso24.js                # Desestructuración de objetos
         ├── laboratorios/
         │   └── laboratorio1.js      # Validador de manifiestos de carga
+        ├── revision/
+        │   └── revision.js          # Repaso de objetos
         └── talleres/
             ├── taller1.js           # Manipulación de objetos de animales
             └── taller2.js           # Recetas: cálculo de ingredientes y dificultad
@@ -196,6 +198,7 @@ Cada tema es un subdirectorio dentro de `src/lecciones/`. Los talleres práctico
 | `src/lecciones/objetos/paso23.js` | Operador de encadenamiento opcional (`?.`) |
 | `src/lecciones/objetos/paso24.js` | Desestructuración de objetos: renombrado, defaults, anidados y notación abreviada |
 | `src/lecciones/objetos/laboratorios/laboratorio1.js` | Validador de manifiestos de carga: normaliza unidades y valida (`normalizeUnits`, `validateManifest`, `processManifest`) |
+| [`src/lecciones/objetos/revision/revision.js`](src/lecciones/objetos/revision/revision.js) | Repaso: propiedades propias y heredadas, métodos y `this`, constructores, encadenamiento opcional, desestructuración y JSON |
 | `src/lecciones/objetos/talleres/taller1.js` | Manipulación de objetos de animales (acceder, agregar, eliminar propiedades) |
 | `src/lecciones/objetos/talleres/taller2.js` | Recetas: cálculo de ingredientes totales y nivel de dificultad |
 
