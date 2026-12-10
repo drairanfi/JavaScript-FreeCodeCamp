@@ -76,5 +76,16 @@ import './lecciones/objetos/paso22.js';
 import './lecciones/objetos/paso23.js';
 import './lecciones/objetos/paso24.js';
 import './lecciones/objetos/laboratorios/laboratorio1.js';
+import './lecciones/objetos/laboratorios/laboratorio2.js';
+import './lecciones/objetos/laboratorios/laboratorio3.js';
 import './lecciones/objetos/talleres/taller1.js';
 import './lecciones/objetos/talleres/taller2.js';
+import './lecciones/objetos/talleres/taller3.js';
+import './lecciones/objetos/revision/revision.js';
+
+// Lecciones del apartado de ciclos.
+import './lecciones/ciclos/paso1.js';
+import './lecciones/ciclos/paso2.js';
+import './lecciones/ciclos/paso3.js';
+import './lecciones/ciclos/paso4.js';
+import './lecciones/ciclos/paso5.js';
