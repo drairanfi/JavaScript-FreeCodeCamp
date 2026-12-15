@@ -89,3 +89,4 @@ import './lecciones/ciclos/paso2.js';
 import './lecciones/ciclos/paso3.js';
 import './lecciones/ciclos/paso4.js';
 import './lecciones/ciclos/paso5.js';
+import './lecciones/ciclos/laboratorios/laboratorio1.js';
