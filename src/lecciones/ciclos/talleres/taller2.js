@@ -18,4 +18,37 @@ function getVowelCount(sentence) {
     return count;
 }
 
-console.log(getVowelCount("Apples are tasty fruits"));
+
+const vowelCount = getVowelCount("Apples are tasty fruits");
+console.log(`Vowel Count: ${vowelCount}`);
+
+function getConsonantCount(sentence) {
+    const vowels = "aeiou";
+    let count = 0;
+
+    for (const char of sentence.toLowerCase()) {
+        if (char >= "a" && char <= "z" && !vowels.includes(char)) {
+            count++;
+        }
+    }
+    return count;
+
+}
+
+const consonantCount = getConsonantCount("Coding is fun");
+console.log(`Consonant Count: ${consonantCount}`);
+
+function getPunctuationCount(sentence) {
+    const punctuations = ".,!?;:-()[]{}\"'–";
+    let count = 0;
+
+    for (const char of sentence) {
+        if (punctuations.includes(char)) {
+            count++;
+        }
+    }
+    return count;
+}
+
+const punctuationCount = getPunctuationCount("WHAT?!?!?!?!?");
+console.log(`Punctuation Count: ${punctuationCount}`);
