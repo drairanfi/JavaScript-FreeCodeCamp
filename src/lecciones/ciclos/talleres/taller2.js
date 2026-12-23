@@ -3,7 +3,6 @@
 // Para comenzar, crea una función getVowelCount con un parámetro llamado sentence. Tu función debe devolver el número total de vocales en una oración. Para este taller, solo se consideran vocales las letras a, e, i, o y u.
 
 function getVowelCount(sentence) {
-
     const letters = ["a", "e", "i", "o", "u"];
     let count = 0;
 
@@ -13,11 +12,9 @@ function getVowelCount(sentence) {
         if (letters.includes(letter)) {
             count++;
         }
-
     }
     return count;
 }
-
 
 const vowelCount = getVowelCount("Apples are tasty fruits");
 console.log(`Vowel Count: ${vowelCount}`);
@@ -32,7 +29,6 @@ function getConsonantCount(sentence) {
         }
     }
     return count;
-
 }
 
 const consonantCount = getConsonantCount("Coding is fun");
@@ -52,3 +48,23 @@ function getPunctuationCount(sentence) {
 
 const punctuationCount = getPunctuationCount("WHAT?!?!?!?!?");
 console.log(`Punctuation Count: ${punctuationCount}`);
+
+function getWordCount(sentence) {
+    if (sentence.trim() === "") {
+        return 0;
+    }
+
+    const words = sentence.trim().split(" ");
+    let count = 0;
+
+    for (const word of words) {
+        if (word !== "") {
+            count++;
+        }
+    }
+
+    return count;
+
+const wordCount = getWordCount("I love freeCodeCamp");
+console.log(`Word Count: ${wordCount}`);
+}
